@@ -9,7 +9,7 @@ Git 사용에 대해 자세하게 안내드리기 위한 GDSC SWU ANDROID TEAM�
 
 1. Solution을 완료하면 GDSC-SWU/2022-Android-Study로 이동하여 Pull Request >'Create Pull Request'클릭! 
 
-![](https://ifh.cc/v-DzgFRD)
+![](https://ifh.cc/g/Hoodbb.png)
 
 2. 미리 작성되어 있는 템플릿을 활용하여 수료 완료한 과정에 체크 표시 입력 및 내용 입력 후 다시 한번 'Create Pull Request' 버튼 클릭! 
 
